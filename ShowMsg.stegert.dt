@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-16"?>
+<DevTrackerData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SolutionTotalEditTime="PT21M34.5407517S" SolutionTotalViewTime="PT39M21.8268216S" SolutionTotalDebugTime="PT4M5.1635139S">
+  <FileVersion>
+    <Major>1</Major>
+    <Minor>0</Minor>
+  </FileVersion>
+  <SolutionFolder>F:\+++ eigene DLLs\ShowMessage</SolutionFolder>
+  <SolutionCreattionDate>2019-12-15T19:54:09.930485+01:00</SolutionCreattionDate>
+  <ProjectsCreatedDateList>
+    <ProjectCreated>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\Test\Test.vbproj</ProjectName>
+      <CreatedDate>2017-12-17T01:37:34.6481465+01:00</CreatedDate>
+    </ProjectCreated>
+    <ProjectCreated>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2017-12-17T01:37:29.6992545+01:00</CreatedDate>
+    </ProjectCreated>
+  </ProjectsCreatedDateList>
+  <SessionTimeList />
+  <LastSessionTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT4M14.3204295S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Enumerations.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-20T15:58:57.4653489+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT24.8614859S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\frmMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-20T16:03:11.7867785+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </LastSessionTimeList>
+  <TotalTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT4.0044004S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\clsMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:21:21.0945851+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M5.1635139S" EditActiveTime="PT5M47.2327198S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-12-15T19:54:52.2327148+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M40.9459263S" EditActiveTime="PT59.4991155S">
+      <ModifiedDate>2019-12-15T21:22:27.4542032+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>2</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Enumerations.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:29:02.8359557+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT18M20.2751451S" EditActiveTime="PT17M56.2634151S">
+      <ModifiedDate>2019-12-15T21:22:27.4642042+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>2</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\frmMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T19:54:09.9674887+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M47.5687558S" EditActiveTime="PT38.2388235S">
+      <ModifiedDate>2019-12-15T20:16:57.6812464+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Test\frmTest.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\Test\Test.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:15:42.2056996+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT14M10.3072352S" EditActiveTime="PT2M0.5393976S">
+      <ModifiedDate>2019-12-15T20:33:40.0214469+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\ShowMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:03:21.855672+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT18.727359S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Win32.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:22:42.9197363+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </TotalTimeList>
+  <HistoryTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT24.8554853S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\frmMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-20T16:03:11.7867785+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M14.3204295S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Enumerations.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-20T15:58:57.4653489+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT26.6254968S" EditActiveTime="PT59.4991155S">
+      <ModifiedDate>2019-12-15T21:22:27.4542032+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Enumerations.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:29:02.8359557+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT18.727359S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Win32.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:22:42.9197363+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4.0044004S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\clsMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:21:21.0945851+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M47.5687558S" EditActiveTime="PT38.2388235S">
+      <ModifiedDate>2019-12-15T20:16:57.6812464+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\Test\frmTest.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\Test\Test.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:15:42.2056996+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT14M10.3072352S" EditActiveTime="PT2M0.5393976S">
+      <ModifiedDate>2019-12-15T20:33:40.0214469+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\ShowMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T20:03:21.855672+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M5.1635139S" EditActiveTime="PT5M47.2327198S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-12-15T19:54:52.2327148+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17M55.42166S" EditActiveTime="PT17M56.2634151S">
+      <ModifiedDate>2019-12-15T21:22:27.4642042+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\+++ eigene DLLs\ShowMessage\frmMessage.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\+++ eigene DLLs\ShowMessage\ShowMsg.vbproj</ProjectName>
+      <CreatedDate>2019-12-15T19:54:09.9674887+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </HistoryTimeList>
+</DevTrackerData>
